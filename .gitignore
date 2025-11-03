@@ -1,0 +1,34 @@
+*.pyc
+.vscode
+output
+build
+diff_rasterization/diff_rast.egg-info
+diff_rasterization/dist
+tensorboard_3d
+screenshots
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# Conda（如果你的 (gs) 是 conda 环境）
+/anaconda3/
+/miniconda3/
+
+# 编译
+build/
+dist/
+*.egg-info/
+
+# 数据和模型
+data/
+output/
+checkpoints/
+*.ply
+*.pth
+*.ckpt
+
+# 日志和系统文件
+*.log
+.DS_Store
